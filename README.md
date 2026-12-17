@@ -1,41 +1,37 @@
-# Hi there, I'm Lucas 👋
+# Lucas Marge
 
-Passionate about computer networks, system administration, cybersecurity, and software development.
+I study **Networks & Telecommunications** at IUT de Blagnac in Toulouse, France, specializing in cybersecurity. I’m interested in **AI infrastructure**, especially how coding agents use tools, access files and communicate over a network.
 
-- 🎓 Currently a student in Computer Networks & Telecommunications with a focus on cybersecurity.
-- ⚙️ Building robust backend architectures, REST APIs, and automated data pipelines.
-- 🗄️ Designing, optimizing, and managing relational databases (SQL, schema modeling).
-- 🛠️ Experimenting with Docker, self-hosted infrastructure, and CI/CD workflows.
+I’m looking for a **2027 internship** in AI infrastructure, backend engineering or platform engineering.
 
----
+## What I’m exploring
 
-### 🛠️ Tech Stack
+How much access does a coding agent need to finish a task?
 
-**Systems, Networks & DevOps**  
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+My next experiment is to run the same coding tasks in isolated Linux environments with different file and network permissions. I want to measure task completion, blocked actions and execution time, then publish the test cases so others can reproduce the results.
 
-**Backend & Web Development**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+## Selected projects
 
-**Databases**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+### [GitHub Metrics](./.github/scripts/generate_metrics.py) · Python, GraphQL, GitHub Actions
 
----
+The dashboard below is generated from GitHub’s GraphQL API. The Python script aggregates daily activity, calculates streaks and renders two SVGs for light and dark mode. A [scheduled workflow](./.github/workflows/metrics.yml) keeps them up to date.
 
-### 📊 GitHub Metrics & Activity
+### [GeoMaster](https://github.com/mydraa/geo) · JavaScript
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./github-metrics.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./github-metrics-light.svg" />
-    <img src="./github-metrics.svg" alt="GitHub Metrics" />
-  </picture>
-</p>
+A bilingual geography atlas for GeoGuessr players. Combine clues like driving side, road markings and license plates to narrow down possible countries, then practice with a photo quiz.
+
+### [IoT telemetry pipeline](https://github.com/mydraa/SAE23) · MQTT, Bash, SQL, PHP
+
+A university project that follows sensor readings from an MQTT broker through a Bash ingestion script into a relational database and a live dashboard.
+
+### [Radio routing on ESP32](https://github.com/mydraa/SAE32-part2) · ESP32, RF95
+
+A six-stage networking lab covering multicast, packet forwarding, hop limits and duplicate suppression. The routing logic was tested in simulation. On-device radio validation is still pending.
+
+## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./github-metrics.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./github-metrics-light.svg">
+  <img src="./github-metrics.svg" width="100%" alt="Lucas’s GitHub activity over the past year, including daily contributions, streaks and language usage">
+</picture>
