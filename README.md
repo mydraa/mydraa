@@ -1,34 +1,44 @@
-# Lucas Marge
+# Hi, I'm Lucas 👋
 
-I study **Networks & Telecommunications** at IUT de Blagnac in Toulouse, France, specializing in cybersecurity. I’m interested in **AI infrastructure**, especially how coding agents use tools, access files and communicate over a network.
+**AI Infrastructure · Software Engineering · Cybersecurity**
 
-I’m looking for a **2027 internship** in AI infrastructure, backend engineering or platform engineering.
+🎓 Networks & Telecommunications student at IUT de Blagnac, University of Toulouse  
+🤖 Exploring AI agents, secure runtimes and Linux isolation  
+🎯 Seeking a 2027 internship in AI infrastructure or software engineering
 
-## What I’m exploring
+---
 
-How much access does a coding agent need to finish a task?
+## 🛠️ Tech Stack
 
-My next experiment is to run the same coding tasks in isolated Linux environments with different file and network permissions. I want to measure task completion, blocked actions and execution time, then publish the test cases so others can reproduce the results.
+**Systems, Networks & DevOps**  
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## Selected projects
+**Backend & Web Development**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 
-### [GitHub Metrics](./.github/scripts/generate_metrics.py) · Python, GraphQL, GitHub Actions
+**Databases**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-The dashboard below is generated from GitHub’s GraphQL API. The Python script aggregates daily activity, calculates streaks and renders two SVGs for light and dark mode. A [scheduled workflow](./.github/workflows/metrics.yml) keeps them up to date.
+---
 
-### [GeoMaster](https://github.com/mydraa/geo) · JavaScript
+## 🚀 Selected Projects
 
-A bilingual geography atlas for GeoGuessr players. Combine clues like driving side, road markings and license plates to narrow down possible countries, then practice with a photo quiz.
+- [GitHub Metrics](./.github/scripts/generate_metrics.py) — Automated GitHub analytics dashboard (Python, GraphQL, Actions).
+- [GeoMaster](https://github.com/mydraa/geo) — Bilingual geospatial knowledge platform (JavaScript).
+- [IoT Data Pipeline](https://github.com/mydraa/SAE23) — Sensor telemetry and monitoring (MQTT, SQL).
+- [ESP32 Radio Routing](https://github.com/mydraa/SAE32-part2) — Embedded networking lab (ESP32, RF95).
 
-### [IoT telemetry pipeline](https://github.com/mydraa/SAE23) · MQTT, Bash, SQL, PHP
+---
 
-A university project that follows sensor readings from an MQTT broker through a Bash ingestion script into a relational database and a live dashboard.
-
-### [Radio routing on ESP32](https://github.com/mydraa/SAE32-part2) · ESP32, RF95
-
-A six-stage networking lab covering multicast, packet forwarding, hop limits and duplicate suppression. The routing logic was tested in simulation. On-device radio validation is still pending.
-
-## GitHub activity
+## 📊 GitHub Metrics & Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./github-metrics.svg">
