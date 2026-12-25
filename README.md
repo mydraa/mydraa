@@ -10,7 +10,7 @@
 
 ## 🛠️ Tech Stack
 
-**Systems, Networks & DevOps**  
+**Systems, Networks & DevOps**   
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
