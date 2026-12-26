@@ -1,44 +1,33 @@
-# Hi, I'm Lucas 👋
+[![Lucas — Networks & AI systems. A radio packet travels from a source through a relay to a receiver.](./assets/radio-link.svg)](https://github.com/mydraa/SAE32-part2)
 
-**AI Infrastructure · Software Engineering · Cybersecurity**
+**Looking for a 2027 internship in AI infrastructure or software engineering** · [Connect on LinkedIn ↗](https://www.linkedin.com/in/lucas-marge-57b9053b7/)
 
-🎓 Networks & Telecommunications student at IUT de Blagnac, University of Toulouse  
-🤖 Exploring AI agents, secure runtimes and Linux isolation  
-🎯 Seeking a 2027 internship in AI infrastructure or software engineering
+I study Networks & Telecommunications at IUT de Blagnac, University of Toulouse. I like working with small devices because every design choice has a cost. How much history should a radio keep? How much processing can a camera do locally?
 
----
+Right now I’m exploring how to isolate AI agents on Linux and limit what they can access.
 
-## 🛠️ Tech Stack
+## How do you stop a radio from forwarding the same packet twice?
 
-**Systems, Networks & DevOps**   
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+In my [ESP32 radio lab](https://github.com/mydraa/SAE32-part2), a relay can hear a packet again after several others have passed through. Remembering only the last packet misses those delayed copies.
 
-**Backend & Web Development**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+The relay stores the **last 10 successful forwards** in a circular buffer. It checks each incoming packet against the sender ID and sequence number. If both match a stored entry, the relay drops the duplicate. A failed transmission leaves the buffer unchanged.
 
-**Databases**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+[Read the relay logic (FR) →](https://github.com/mydraa/SAE32-part2/blob/main/docs/etape-6.md) · [Browse all six stages](https://github.com/mydraa/SAE32-part2#les-six-étapes)
 
----
+## More projects
 
-## 🚀 Selected Projects
+**[Object detection on Raspberry Pi](https://github.com/mydraa/yolo)**  
+Picamera2 captures frames, YOLO detects objects on the Pi, and a Discord webhook sends an alert when a target appears.
 
-- [GitHub Metrics](./.github/scripts/generate_metrics.py) — Automated GitHub analytics dashboard (Python, GraphQL, Actions).
-- [GeoMaster](https://github.com/mydraa/geo) — Bilingual geospatial knowledge platform (JavaScript).
-- [IoT Data Pipeline](https://github.com/mydraa/SAE23) — Sensor telemetry and monitoring (MQTT, SQL).
-- [ESP32 Radio Routing](https://github.com/mydraa/SAE32-part2) — Embedded networking lab (ESP32, RF95).
+**[IoT monitoring dashboard](https://github.com/mydraa/SAE23)**  
+A Bash script subscribes to MQTT topics and writes sensor readings to MySQL. A PHP dashboard shows current values alongside historical averages.
 
----
+**[GeoMaster](https://github.com/mydraa/geo)**  
+An interactive atlas in English and French. Filter countries by clues you can see from the road, like license plates, driving side and roadside posts.
 
-## 📊 GitHub Metrics & Activity
+## GitHub activity
+
+I built [this dashboard in Python](https://github.com/mydraa/mydraa/blob/main/.github/scripts/generate_metrics.py) using GitHub’s GraphQL API and GitHub Actions.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./github-metrics.svg">
