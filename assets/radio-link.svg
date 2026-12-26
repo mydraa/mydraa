@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="226" viewBox="0 0 960 226" role="img" aria-labelledby="title desc">
+<title id="title">Lucas • Networks and AI systems</title>
+<desc id="desc">A radio packet travels from a source node through a relay to a receiver.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#08131f"/><stop offset="1" stop-color="#0b2936"/></linearGradient>
+  <linearGradient id="signal"><stop stop-color="#60edba"/><stop offset="1" stop-color="#68caff"/></linearGradient>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1" fill="#94d5e8" opacity=".22"/></pattern>
+</defs>
+<rect width="960" height="226" rx="18" fill="url(#bg)"/>
+<rect x="420" width="540" height="226" rx="18" fill="url(#grid)"/>
+<g font-family="DejaVu Sans, sans-serif">
+  <text x="44" y="51" fill="#68edc2" font-family="monospace" font-size="18" letter-spacing="3">@MYDRAA</text>
+  <text x="40" y="136" fill="#f3faff" font-size="86" font-weight="700" letter-spacing="-4">Lucas<tspan fill="#68edc2">.</tspan></text>
+  <text x="44" y="185" fill="#c6ddea" font-size="25">Networks &amp; AI systems</text>
+</g>
+<g fill="none" stroke="url(#signal)" stroke-width="3" stroke-linejoin="round">
+  <path d="M491 130H541L618 68H713L790 130H861"/>
+</g>
+<g fill="none" stroke="#62e7c2">
+  <circle cx="491" cy="130" r="33" opacity=".28"/><circle cx="491" cy="130" r="46" opacity=".13"/>
+  <circle cx="491" cy="130" r="19" fill="#0b2230" stroke-width="2"/><circle cx="491" cy="130" r="7" fill="#62e7c2"/>
+  <rect x="565" y="94" width="28" height="10" rx="5" transform="rotate(-39 579 99)" fill="#a2ffe1"/>
+</g>
+<g fill="#0b2230" stroke="#77dcdf" stroke-width="2">
+  <rect x="646" y="48" width="40" height="40" rx="9"/>
+  <path d="M656 68h19m-8-8 8 8-8 8" fill="none" stroke-width="3"/>
+</g>
+<g stroke="#68caff" fill="none">
+  <circle cx="861" cy="130" r="33" opacity=".32"/><circle cx="861" cy="130" r="46" opacity=".14"/>
+  <circle cx="861" cy="130" r="19" fill="#0b2230" stroke-width="2"/><circle cx="861" cy="130" r="7" fill="#68caff"/>
+</g>
+<g font-family="monospace" font-size="17" letter-spacing="2" text-anchor="middle" fill="#c6ddea">
+  <text x="491" y="200">SOURCE</text><text x="666" y="125">RELAY</text><text x="861" y="200">RECEIVER</text>
+</g>
+</svg>
