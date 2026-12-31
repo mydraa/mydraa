@@ -18,6 +18,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
       - name: Generate GitHub Metrics SVGs
         env:
@@ -31,7 +33,22 @@ jobs:
 
       - name: Commit updated SVGs
         run: |
-          git config user.name "mydraa"
-          git config user.email "lucas.marge.6@gmail.com"
+          git config user.name "Lucas"
+          git config user.email "111710068+mydraa@users.noreply.github.com"
           git add github-metrics.svg github-metrics-light.svg
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(metrics): update github metrics" && git push)
+          if git diff --cached --quiet; then
+            echo "No metrics changes to publish."
+            exit 0
+          fi
+          git commit -m "chore(metrics): update github metrics"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt ${attempt}/3 failed; retrying..."
+            sleep $((attempt * 2))
+          done
+          echo "Unable to publish metrics after 3 attempts." >&2
+          exit 1
