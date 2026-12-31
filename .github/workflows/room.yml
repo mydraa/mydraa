@@ -32,7 +32,7 @@ jobs:
       - name: Publish only visible changes
         run: |
           git diff --quiet -- assets/room.svg && exit 0
-          git config user.name "Lucas"
+          git config user.name "mydraa"
           git config user.email "lucas.marge.6@gmail.com"
           git add -- assets/room.svg
           git commit -m "Refresh the sky over Toulouse"

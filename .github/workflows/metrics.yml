@@ -31,7 +31,7 @@ jobs:
 
       - name: Commit updated SVGs
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "mydraa"
+          git config user.email "lucas.marge.6@gmail.com"
           git add github-metrics.svg github-metrics-light.svg
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore(metrics): update github metrics" && git push)
