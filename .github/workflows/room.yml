@@ -19,12 +19,14 @@ permissions:
 
 jobs:
   weather:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
         with:
           ref: main
+          fetch-depth: 0
       - name: Check lighting and weather rules
         run: node --test .github/scripts/room-weather.test.mjs
       - name: Read current Toulouse conditions
@@ -32,8 +34,18 @@ jobs:
       - name: Publish only visible changes
         run: |
           git diff --quiet -- assets/room.svg && exit 0
-          git config user.name "mydraa"
-          git config user.email "lucas.marge.6@gmail.com"
+          git config user.name "Lucas"
+          git config user.email "111710068+mydraa@users.noreply.github.com"
           git add -- assets/room.svg
           git commit -m "Refresh the sky over Toulouse"
-          git push origin HEAD:main
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt ${attempt}/3 failed; retrying..."
+            sleep $((attempt * 2))
+          done
+          echo "Unable to publish room update after 3 attempts." >&2
+          exit 1
