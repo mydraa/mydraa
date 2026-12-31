@@ -1,4 +1,4 @@
-// The SVG is its own template. Only the class on its root changes at refresh.
+// The SVG is its own template. Lighting, weather and events use root attributes.
 import { readFile, writeFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 
@@ -61,13 +61,26 @@ export function conditions(current, now) {
     .filter(Boolean).join(' ');
 }
 
+export function occasion(now) {
+  const local = new Intl.DateTimeFormat('en-GB', {
+    timeZone: zone, day: '2-digit', month: '2-digit',
+  }).formatToParts(now);
+  const number = type => Number(local.find(part => part.type === type).value);
+  const date = number('month') * 100 + number('day');
+  if (date === 1231 || date === 101) return 'new-year';
+  if (date >= 1201 && date <= 1226) return 'christmas';
+  if (date >= 1025 && date <= 1031) return 'halloween';
+  return 'none';
+}
+
 export function update(svg, data, now) {
   const attr = /^<svg class="(?:night|day|dusk) ((?:clear|cloudy)(?: wet| snow)?(?: windy)?)"/;
   const previous = svg.match(attr);
   if (!previous) throw new Error('Missing room state on the SVG root');
   const weather = data ? conditions(data.current, now) : previous[1];
   const state = lighting(now, data?.daily) + ' ' + weather;
-  return svg.replace(attr, '<svg class="' + state + '"');
+  return svg.replace(attr, '<svg class="' + state + '"')
+    .replace(/data-event="[^"]*"/, 'data-event="' + occasion(now) + '"');
 }
 
 async function refresh() {

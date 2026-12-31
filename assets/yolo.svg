@@ -1,20 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="151" viewBox="0 0 420 151" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="218" viewBox="0 0 420 218" role="img">
   <title>YOLO on Pi · Object detection</title>
   <style>text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#edf3ff} .mono {font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}</style>
-  <g transform="translate(6 0)">
-  <rect x="0.75" y="0.75" width="412.5" height="138.5" fill="#121a2b" rx="12" stroke="#2b3850" stroke-width="1.5"/>
-  <rect x="19.75" y="22.75" width="94.5" height="94.5" fill="#163551" rx="9" stroke="#163551" stroke-width="1.5"/>
-  <g transform="translate(19 22) scale(3)" shape-rendering="crispEdges">
-    <path fill="#5b9dfc" d="M3 13h3v-3h4V8h12v2h4v3h3v6h-3v3h-4v2H10v-2H6v-3H3Z"/>
-    <path fill="#c6edff" d="M4 15h3v-3h4v-2h10v2h4v3h3v2h-3v3h-4v2H11v-2H7v-3H4Z"/>
-    <path fill="#3681da" d="M12 10h8v2h2v8h-2v2h-8v-2h-2v-8h2Z"/>
-    <path fill="#152346" d="M14 12h4v2h2v4h-2v2h-4v-2h-2v-4h2Z"/>
-    <path fill="#fff" d="M13 12h3v3h-3Z"/>
-    <path stroke="#6af3ef" stroke-width="2" fill="none" d="M3 10V4h6m14 0h6v6M3 22v6h6m14 0h6v-6"/>
-  </g>
-  <text x="134" y="48" font-size="25" font-weight="700" style="fill:#eaf2ff" >YOLO on Pi</text>
-  <text x="135" y="78" font-size="19" font-weight="500" style="fill:#c1cde3" >Object detection</text>
-  <text x="135" y="111" font-size="16" font-weight="600" style="fill:#86dafa" >Python · Picamera2</text>
-  <path transform="translate(378 25)" d="M0 12L12 0M1 0H12V11" stroke="#86dafa" fill="none" stroke-width="2.5"/>
-  </g>
+<g transform="translate(6 0) scale(1)">  <rect x="0.75" y="0.75" width="412.5" height="204.5" fill="#121a2b" rx="12" stroke="#2b3850" stroke-width="1.5"/>
+<clipPath id="window"><rect width="414" height="206" rx="12"/></clipPath><g clip-path="url(#window)"><svg width="414" height="104" viewBox="0 0 104 28" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges"><style>@media (prefers-reduced-motion:no-preference){.scan{animation:scan 4s steps(20) infinite}.lock{animation:lock 4s step-end infinite}}@keyframes scan{0%,65%,100%{opacity:0;transform:translateY(0)}5%,47%{opacity:.9}55%,64%{opacity:0;transform:translateY(20px)}}@keyframes lock{0%,90%{opacity:.18}48%{opacity:1}}</style><defs><linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#0b1936"/><stop offset="1" stop-color="#194663"/></linearGradient></defs><rect x="0" y="0" width="104" height="28" fill="url(#sky)"/><rect x="0" y="0" width="0.3" height="28" fill="#28506c"/><rect x="12" y="0" width="0.3" height="28" fill="#28506c"/><rect x="24" y="0" width="0.3" height="28" fill="#28506c"/><rect x="36" y="0" width="0.3" height="28" fill="#28506c"/><rect x="48" y="0" width="0.3" height="28" fill="#28506c"/><rect x="60" y="0" width="0.3" height="28" fill="#28506c"/><rect x="72" y="0" width="0.3" height="28" fill="#28506c"/><rect x="84" y="0" width="0.3" height="28" fill="#28506c"/><rect x="96" y="0" width="0.3" height="28" fill="#28506c"/><rect x="108" y="0" width="0.3" height="28" fill="#28506c"/><rect x="0" y="0" width="104" height="0.3" fill="#28506c"/><rect x="0" y="8" width="104" height="0.3" fill="#28506c"/><rect x="0" y="16" width="104" height="0.3" fill="#28506c"/><rect x="0" y="24" width="104" height="0.3" fill="#28506c"/><path fill="#285478" d="M0 11H7V7h7v4h6v5h6v-3h8v9h37V11h6v4h5V6h11v5h11v17H0Z"/><rect x="0" y="22" width="104" height="6" fill="#0e203e"/><rect x="2" y="17" width="2" height="1" fill="#64b0cc"/><rect x="13" y="17" width="2" height="1" fill="#64b0cc"/><rect x="24" y="17" width="2" height="1" fill="#64b0cc"/><rect x="35" y="17" width="2" height="1" fill="#64b0cc"/><rect x="46" y="17" width="2" height="1" fill="#64b0cc"/><rect x="57" y="17" width="2" height="1" fill="#64b0cc"/><rect x="68" y="17" width="2" height="1" fill="#64b0cc"/><rect x="79" y="17" width="2" height="1" fill="#64b0cc"/><rect x="90" y="17" width="2" height="1" fill="#64b0cc"/><rect x="101" y="17" width="2" height="1" fill="#64b0cc"/><g transform="translate(52 7) scale(1)"><path fill="#ffac54" d="M-8 0h2v1h2v2h8V1h2V0h2v13H6v2H-6v-2h-2Z"/><path fill="#ce612e" d="M-7 2h2v2h-2ZM5 2h2v2H5ZM-1 3h2v3h-2ZM-8 8h2v1h-2ZM6 8h2v1H6Z"/><path fill="#ffdda1" d="M-3 10h6v1h2v3H-5v-3h2Z"/><path fill="#251735" d="M-5 7h2v3h-2Zm8 0h2v3H3Zm-4 4h2v1h-2Z"/></g><path fill="#a6eafa" d="M6 4h7v1H7v4H6Zm0 20h7v-1H7v-4H6ZM98 4h-7v1h6v4h1Zm0 20h-7v-1h6v-4h1Z"/><g class="lock" style="animation-delay:0s"><path stroke="#68ffd9" d="M40 4H64V24H40Z" fill="none"/><rect x="64" y="4" width="8" height="3" fill="#68ffd9"/><rect x="65" y="5" width="4" height="1" fill="#105857"/></g><g class="scan" style="animation-delay:0s"><rect x="32" y="4" width="40" height="1" fill="#a4fcff"/></g></svg></g>
+  <text x="17" y="135" font-size="24" font-weight="700" style="fill:#eaf2ff" >YOLO on Pi</text>
+  <path transform="translate(380 119)" d="M0 12L12 0M1 0H12V11" stroke="#86dafa" fill="none" stroke-width="2.5"/>
+  <text x="17" y="161" font-size="18" font-weight="500" style="fill:#c1cde3" >Object detection</text>
+  <text x="17" y="186" font-size="16" font-weight="600" style="fill:#86dafa" >Python · Picamera2</text></g>
 </svg>

@@ -1,6 +1,6 @@
-<svg class="night cloudy" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1837" height="856" viewBox="0 0 1837 856" role="img" aria-labelledby="name description">
+<svg class="night cloudy" data-event="new-year" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1837" height="856" viewBox="0 0 1837 856" role="img" aria-labelledby="name description">
   <title id="name">MYDRAA · Lucas's desk</title>
-  <desc id="description">Two screens overlook Toulouse. Lucas takes a coffee break while YOLO spots his cat. An Airbus BelugaXL crosses the window. Sky and lighting are updated by GitHub Actions.</desc>
+  <desc id="description">Two screens overlook Toulouse. Network activity lights blink beneath the desk. Lucas takes a coffee break while YOLO spots his cat. An Airbus BelugaXL crosses the window. Sky and lighting are updated by GitHub Actions.</desc>
   <defs>
     <clipPath id="coffeeWindow"><rect x="765" y="369" width="312" height="288"/></clipPath>
     <clipPath id="ceramic"><rect x="-24" y="-19" width="48" height="38"/></clipPath>
@@ -78,7 +78,27 @@
     <pattern id="crt" width="4" height="6" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#699fff" opacity=".055"/></pattern>
     <path id="star" d="M-3 -13H3V-3H13V3H3V13H-3V3H-13V-3H-3Z" fill="#fffddd"/>
     <path id="z" d="M0 0h24v6h-6v6h-6v6h12v6H0v-6h6v-6h6V6H0Z" fill="#ffe5b5"/>
+    <g id="salute">
+      <path d="M-3-54h6v12h-6ZM-3 42h6v12h-6ZM-54-3h12v6h-12ZM42-3h12v6H42ZM-37-37h7v7h-7ZM30-37h7v7h-7ZM-37 30h7v7h-7ZM30 30h7v7h-7Z"/>
+      <path fill="#fff3cd" d="M-3-24h6v6h-6ZM-3 18h6v6h-6ZM-24-3h6v6h-6ZM18-3h6v6h-6ZM-15-15h5v5h-5ZM10-15h5v5h-5ZM-15 10h5v5h-5ZM10 10h5v5h-5Z"/>
+      <path d="M-20-45h5v5h-5ZM15-45h5v5h-5ZM-20 40h5v5h-5ZM15 40h5v5h-5ZM-45-20h5v5h-5ZM40-20h5v5h-5ZM-45 15h5v5h-5ZM40 15h5v5h-5Z"/>
+    </g>
     <style>
+      .fir,.pumpkin,.fireworks {display:none}
+      [data-event="christmas"] .fir,[data-event="halloween"] .pumpkin,
+      [data-event="new-year"].night .fireworks,[data-event="new-year"].dusk .fireworks {display:inline}
+      .burst {opacity:.85}
+      @media (prefers-reduced-motion:no-preference) {
+        .netA {animation:blink 1.7s steps(2) infinite}
+        .netB {animation:blink 2.3s steps(2) -.7s infinite}
+        .burst {animation:firework 7s steps(8) infinite}
+      }
+      @keyframes firework {
+        0%,35%,100% {opacity:0;transform:scale(.15)}
+        4% {opacity:1;transform:scale(.46)}
+        16% {opacity:.94;transform:scale(1)}
+        32% {opacity:0;transform:translateY(17px) scale(1.13)}
+      }
       text {font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:39px;font-weight:600;fill:#d7eaff}
       .cmd {fill:#6af6b0}
       .accent {fill:#ffca7c}
@@ -217,6 +237,11 @@
         </g>
         <g class="windLines" stroke="#f4f4ff" stroke-width="3" opacity=".58"><path class="drift" d="M110 174h66m14 0h8M360 232h97M680 174h66m14 0h8M930 232h97M274 108h40m530 0h40"/></g>
       </g>
+      <g class="fireworks">
+        <g transform="translate(296 139)" fill="#ffce72"><use class="burst" xlink:href="#salute" style="animation-delay:-.7s"/></g>
+        <g transform="translate(139 207) scale(.67)" fill="#71ffdf"><use class="burst" xlink:href="#salute" style="animation-delay:-3.1s"/></g>
+        <g transform="translate(389 102) scale(.62)" fill="#ffa8d2"><use class="burst" xlink:href="#salute" style="animation-delay:-5.2s"/></g>
+      </g>
       <g class="aircraft"><use xlink:href="#beluga" transform="scale(1.24)"/></g>
     </g>
     <g clip-path="url(#panes)">
@@ -227,6 +252,47 @@
         </g>
         <g class="snowfall" opacity=".9"><path id="flakes" d="M20 0h6v6h-6ZM149 71h6v6h-6ZM278 22h6v6h-6ZM407 93h6v6h-6ZM82 44h6v6h-6ZM211 115h6v6h-6ZM340 66h6v6h-6ZM469 17h6v6h-6ZM144 88h6v6h-6ZM273 39h6v6h-6ZM402 110h6v6h-6ZM77 61h6v6h-6ZM206 12h6v6h-6ZM335 83h6v6h-6Z" fill="#f3f8ff"/><use xlink:href="#flakes" x="0" y="-120" /><use xlink:href="#flakes" x="0" y="120" /><use xlink:href="#flakes" x="0" y="240" /><use xlink:href="#flakes" x="0" y="360" /><use xlink:href="#flakes" x="0" y="480" /></g>
       </g>
+    </g>
+    <!-- The switch, Pi and server sit in the open bay between the drawers and chair. -->
+    <g transform="translate(639 635)">
+      <path d="M-18 159H192V174H-18Z" fill="#060725" opacity=".65"/>
+      <path d="M6 138H24V168H6ZM138 138H156V168H138Z" fill="#080d24"/>
+      <path d="M0 49H161V162H0Z" fill="#10132b" stroke="#090927" stroke-width="7"/>
+      <path d="M0 49H161V57H0ZM0 61H6V155H0ZM154 61H161V155H154Z" fill="#595684"/>
+      <path fill="#302e58" d="M11 63H149V91H11ZM11 97H149V123H11ZM11 129H149V154H11Z"/>
+      <path fill="#75759b" d="M12 63H146V67H12ZM12 97H146V100H12ZM12 129H146V132H12Z"/>
+      <path fill="#0c122e" d="M17 72H32V85H17ZM38 72H53V85H38ZM59 72H74V85H59ZM80 72H95V85H80ZM18 104H99V117H18ZM18 136H99V149H18Z"/>
+      <path fill="none" stroke="#656d9f" stroke-width="5" stroke-dasharray="4 5" d="M23 110H97M23 142H97"/>
+      <path fill="#55efc0" d="M110 74H117V81H110ZM110 107H118V115H110ZM110 138H118V146H110Z"/>
+      <path class="netA" fill="#ffe079" d="M123 74H130V81H123ZM134 107H142V115H134ZM123 138H131V146H123Z"/>
+      <path class="netB" fill="#65daff" d="M135 74H142V81H135ZM123 107H131V115H123ZM134 138H142V146H134Z"/>
+      <path fill="#192242" stroke="#0a0c28" stroke-width="6" d="M40 11H128V47H40Z"/>
+      <path fill="#258d80" d="M42 13H125V42H42Z"/>
+      <path fill="#6ee3b8" d="M42 13H125V17H42Z"/>
+      <path fill="#121633" d="M65 20H90V39H65Z"/>
+      <path fill="#f3bc75" d="M47 20H53V24H47ZM56 20H61V24H56ZM95 20H100V24H95Z"/>
+      <path class="netA" fill="#ff798c" d="M46 32H54V38H46Z"/>
+      <path fill="#b9bfd2" d="M102 20H128V38H102Z"/>
+      <path fill="#15162e" d="M106 24H125V34H106Z"/>
+      <path fill="none" stroke="#0a1027" stroke-width="10" d="M113 28H177V103H157M24 78H-11V34H40"/>
+      <path fill="none" stroke="#4ba7e8" stroke-width="5" d="M113 28H177V103H157"/>
+      <path fill="none" stroke="#f59a54" stroke-width="5" d="M24 78H-11V34H40"/>
+    </g>
+    <!-- Small ornaments on the sill, selected by local date. -->
+    <g class="fir" transform="translate(308 521) scale(4)">
+      <path fill="#9d4b37" d="M-3-7H4V0H-3Z"/>
+      <path fill="#094038" stroke="#131730" stroke-width="1.5" d="M-1-31H2V-28H4V-24H6V-21H4V-19H7V-16H9V-13H6V-11H9V-8H12V-5H-11V-8H-9V-11H-6V-13H-8V-16H-6V-19H-3V-21H-5V-24H-3V-28H-1Z"/>
+      <path fill="#239869" d="M0-29H2V-26H4V-23H-3V-26H0ZM-2-21H3V-19H6V-16H-6V-18H-3ZM-4-13H6V-11H8V-8H-8V-10H-4Z"/>
+      <path fill="#ff7978" d="M-3-24h2v2h-2ZM4-17h2v2H4ZM-6-10h2v2h-2ZM3-9h2v2H3Z"/>
+      <path fill="#ffdc70" d="M0-37H2V-35H5V-33H3V-30H-1V-33H-3V-35H0Z"/>
+      <path class="netB" fill="#fff6c1" d="M1-26h2v2H1ZM-4-18h2v2h-2ZM-1-12h2v2h-2ZM8-9h2v2H8Z"/>
+    </g>
+    <g class="pumpkin" transform="translate(262 431) scale(4)">
+      <path fill="#639659" d="M9 8V1H14V3H12V8Z"/>
+      <path fill="#cf542e" stroke="#2f1631" stroke-width="1.5" d="M4 6H18V8H21V11H23V18H21V21H18V23H4V21H1V18H-1V11H1V8H4Z"/>
+      <path fill="#ff9636" d="M5 7H16V9H19V18H17V20H5V18H3V10H5Z"/>
+      <path fill="#47203b" d="M5 10H7V12H9V14H4V12H5ZM15 10H17V12H18V14H13V12H15ZM4 16H8V18H10V16H13V18H15V16H18V19H15V20H7V19H4Z"/>
+      <path class="netA" fill="#ffe866" d="M5 12h2v2H5ZM15 12h2v2H15ZM8 18h6v1H8Z"/>
     </g>
     <!-- Network and cat. -->
     <path d="M1724 162h16v13h-16Z" class="led" fill="#0c2436"/>

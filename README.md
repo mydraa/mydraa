@@ -7,6 +7,12 @@
   <a href="https://www.linkedin.com/in/lucas-marge-57b9053b7/"><picture><source media="(max-width: 700px)" srcset="./assets/about-small.svg"><img src="./assets/about.svg" width="100%" alt="Hi, I’m Lucas. I study Networks and Telecommunications at IUT de Blagnac and I’m looking for a 2027 internship in AI infrastructure or software engineering. Connect on LinkedIn."></picture></a>
 </p>
 
+<a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+author%3Amydraa+-user%3Amydraa+is%3Apublic"><picture><source media="(max-width: 700px)" srcset="./assets/open-source-small.svg"><img src="./assets/open-source.svg" alt="Open source · View all my external pull requests" width="100%"></picture></a>
+
+<p align="center">
+  <a href="https://github.com/YoyoJesus/CardSmith/pull/45"><picture><source media="(max-width: 700px)" srcset="./assets/cardsmith-small.svg"><img src="./assets/cardsmith.svg" alt="CardSmith #45 · Merged · Match subtitle color to the chosen theme" width="49%"></picture></a><a href="https://github.com/sharjeelfaiq/superbstring/pull/68"><picture><source media="(max-width: 700px)" srcset="./assets/superbstring-small.svg"><img src="./assets/superbstring.svg" alt="superbstring #68 · Merged · Preserve spaces before .NET and decimals" width="49%"></picture></a>
+</p>
+
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/projects-small.svg">
   <img src="./assets/projects.svg" width="100%" alt="Projects">

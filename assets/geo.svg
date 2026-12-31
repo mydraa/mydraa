@@ -1,19 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="151" viewBox="0 0 420 151" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="218" viewBox="0 0 420 218" role="img">
   <title>GeoMaster · Visual geography atlas</title>
   <style>text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#edf3ff} .mono {font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}</style>
-  <g transform="translate(6 0)">
-  <rect x="0.75" y="0.75" width="412.5" height="138.5" fill="#121a2b" rx="12" stroke="#2b3850" stroke-width="1.5"/>
-  <rect x="19.75" y="22.75" width="94.5" height="94.5" fill="#3c3042" rx="9" stroke="#3c3042" stroke-width="1.5"/>
-  <g transform="translate(19 22) scale(3)" shape-rendering="crispEdges">
-    <path fill="#477ed5" d="M12 3h8v1h3v2h3v2h2v4h1v9h-2v3h-2v2h-3v2h-3v1h-7v-1H9v-2H6v-3H4v-3H3v-8h1V9h2V6h3V4h3Z"/>
-    <path fill="#6abeff" d="M12 4h8v1h3v2h2v2h2v5H5v-3h1V9h2V7h2V5h2Z"/>
-    <path fill="#ffe392" d="M12 4h6v2h-3v3h-3v4H9v4H6v-2H4v-3h1V9h2V7h3V5h2Zm7 3h4v2h3v3h2v5h-4v-2h-4v-2h-3v-3h2ZM11 16h4v2h4v2h-2v3h-2v3h-2v-5h-2Z"/>
-    <path fill="#fa9670" d="M6 15h3v2H6Zm5 4h2v2h-2Zm2 5h2v2h-2ZM20 13h4v2h-4Zm4 2h4v2h-4Z"/>
-    <path d="M4 25h5v-1h4v-2h5v-2h4v-2h4v-2h3v-2h2" stroke="#ffe0bf" fill="none"/>
-  </g>
-  <text x="134" y="48" font-size="25" font-weight="700" style="fill:#eaf2ff" >GeoMaster</text>
-  <text x="135" y="78" font-size="19" font-weight="500" style="fill:#c1cde3" >Visual geography atlas</text>
-  <text x="135" y="111" font-size="16" font-weight="600" style="fill:#ffbf83" >GeoGuessr · 122 countries</text>
-  <path transform="translate(378 25)" d="M0 12L12 0M1 0H12V11" stroke="#ffbf83" fill="none" stroke-width="2.5"/>
-  </g>
+<g transform="translate(6 0) scale(1)">  <rect x="0.75" y="0.75" width="412.5" height="204.5" fill="#121a2b" rx="12" stroke="#2b3850" stroke-width="1.5"/>
+<clipPath id="window"><rect width="414" height="206" rx="12"/></clipPath><g clip-path="url(#window)"><svg width="414" height="104" viewBox="0 0 104 28" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges"><style>@media (prefers-reduced-motion:no-preference){.pin{animation:bounce 3.5s steps(3) infinite}.wave{animation:drift 5s steps(6) infinite alternate}}@keyframes bounce{0%,45%,100%{transform:translateY(0)}65%,80%{transform:translateY(-3px)}}@keyframes drift{to{transform:translateX(6px)}}</style><defs><linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#915583"/><stop offset="0.5" stop-color="#ffb46e"/><stop offset="1" stop-color="#ffda91"/></linearGradient></defs><rect x="0" y="0" width="104" height="28" fill="url(#sky)"/><path fill="#fff0b0" d="M67 5h6v1h2v2h1v5h-1v2h-2v1h-6v-1h-2v-2h-1V8h1V6h2Z"/><path fill="#be6760" d="M0 28V10H0V10H5V8H10V9H16V7H21V10H26V12H31V11H36V12H42V14H47V13H52V11H57V12H62V14H68V15H73V12H78V10H83V9H88V12H94V10H99V8H104V9V28Z"/><path fill="#66426a" d="M0 28V13H0V13H5V12H11V11H16V10H22V11H27V14H33V13H38V15H44V16H49V18H55V17H60V16H66V15H71V14H77V16H82V14H88V12H93V11H99V10H104V12V28Z"/><rect x="0" y="18" width="104" height="10" fill="#356784"/><g class="wave" style="animation-delay:0s"><path fill="#ffcc8d" d="M59 18h15v1H59Zm5 3h11v1H64Zm-4 3h8v1h-8Z"/></g><path fill="#252541" d="M0 28V17H0V17H6V16H12V18H17V16H23V18H29V20H35V21H40V22H46V25H52V26H58V27H64V28H69V26H75V25H81V22H87V20H92V17H98V17H104V16V28Z"/><g transform="translate(2 10) scale(1)"><path fill="#252541" d="M0 0h1v2h1v2h1v1H2v1h2v2H1v2H0V8h-3V6h2V5h-1V4h1V2h1Z"/></g><g transform="translate(8 11) scale(1)"><path fill="#252541" d="M0 0h1v2h1v2h1v1H2v1h2v2H1v2H0V8h-3V6h2V5h-1V4h1V2h1Z"/></g><g transform="translate(15 12) scale(1)"><path fill="#252541" d="M0 0h1v2h1v2h1v1H2v1h2v2H1v2H0V8h-3V6h2V5h-1V4h1V2h1Z"/></g><g transform="translate(28 13) scale(1)"><path fill="#252541" d="M0 0h1v2h1v2h1v1H2v1h2v2H1v2H0V8h-3V6h2V5h-1V4h1V2h1Z"/></g><g transform="translate(35 10) scale(1)"><path fill="#252541" d="M0 0h1v2h1v2h1v1H2v1h2v2H1v2H0V8h-3V6h2V5h-1V4h1V2h1Z"/></g><g transform="translate(86 11) scale(1)"><path fill="#252541" d="M0 0h1v2h1v2h1v1H2v1h2v2H1v2H0V8h-3V6h2V5h-1V4h1V2h1Z"/></g><g transform="translate(94 12) scale(1)"><path fill="#252541" d="M0 0h1v2h1v2h1v1H2v1h2v2H1v2H0V8h-3V6h2V5h-1V4h1V2h1Z"/></g><g transform="translate(100 13) scale(1)"><path fill="#252541" d="M0 0h1v2h1v2h1v1H2v1h2v2H1v2H0V8h-3V6h2V5h-1V4h1V2h1Z"/></g><g transform="translate(48 4) scale(1)"><g class="pin" style="animation-delay:0s"><path fill="#ff6749" d="M-3 1h6v1h2v2h1v5H4v2H2v2H1v2h-2v-2h-1v-2h-2V9h-2V4h1V2h2Z"/><rect x="-2" y="4" width="4" height="4" fill="#fff4cb"/><rect x="-6" y="4" width="1" height="4" fill="#ffb975"/></g></g></svg></g>
+  <text x="17" y="135" font-size="24" font-weight="700" style="fill:#eaf2ff" >GeoMaster</text>
+  <path transform="translate(380 119)" d="M0 12L12 0M1 0H12V11" stroke="#ffbf83" fill="none" stroke-width="2.5"/>
+  <text x="17" y="161" font-size="18" font-weight="500" style="fill:#c1cde3" >Visual geography atlas</text>
+  <text x="17" y="186" font-size="16" font-weight="600" style="fill:#ffbf83" >GeoGuessr · 122 countries</text></g>
 </svg>

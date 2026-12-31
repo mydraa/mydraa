@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { lighting, conditions, update } from './room-weather.mjs';
+import { lighting, conditions, update, occasion } from './room-weather.mjs';
 
 const now = Date.parse('2026-12-31T12:00Z');
 const current = { time: now / 1000, weather_code: 0, precipitation: 0,
@@ -40,7 +40,22 @@ test('only the state changes, repeated runs are stable, and failures preserve th
   assert.equal(update(day, data, now), day);
   const night = update(day, null, now + 10 * 3600000);
   assert.equal(night, day.replace('class="day ', 'class="night '));
-  const withoutState = s => s.replace(/^<svg class="[^"]+"/, '<svg');
+  const withoutState = s => s.replace(/^<svg class="[^"]+" data-event="[^"]+"/, '<svg');
   assert.equal(withoutState(day), withoutState(svg));
   assert.throws(() => update('<svg/>', data, now));
+});
+
+test('decorations follow Paris time, even during a weather outage', () => {
+  for (const [iso, expected] of [
+    ['2026-10-24T21:59Z','none'], ['2026-10-24T22:00Z','halloween'],
+    ['2026-10-31T23:00Z','none'], ['2026-11-30T23:00Z','christmas'],
+    ['2026-12-26T23:00Z','none'], ['2026-12-30T23:00Z','new-year'],
+    ['2027-01-01T22:59Z','new-year'], ['2027-01-01T23:00Z','none'],
+  ]) {
+    const time = Date.parse(iso);
+    assert.equal(occasion(time), expected);
+    const result = update(svg, null, time);
+    assert.ok(result.includes('data-event="' + expected + '"'));
+    assert.equal(update(result, null, time), result);
+  }
 });
