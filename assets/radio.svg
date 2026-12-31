@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="151" viewBox="0 0 420 151" role="img">
+  <title>ESP32 Radio · Multi-hop radio routing</title>
+  <style>text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#edf3ff} .mono {font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}</style>
+  <g transform="translate(0 0)">
+  <rect x="0.75" y="0.75" width="412.5" height="138.5" fill="#121a2b" rx="12" stroke="#2b3850" stroke-width="1.5"/>
+  <rect x="19.75" y="22.75" width="94.5" height="94.5" fill="#302955" rx="9" stroke="#302955" stroke-width="1.5"/>
+  <g transform="translate(19 22) scale(3)" shape-rendering="crispEdges">
+    <path fill="#8270c8" d="M5 8h2v7H5zM9 10h2v3H9zM25 8h2v7h-2zM21 10h2v3h-2z"/>
+    <path stroke="#bca5ff" fill="none" stroke-width="2" d="M9 4H7v2H5v2H4v7h1v2h2v2h2M23 4h2v2h2v2h1v7h-1v2h-2v2h-2M12 7h-2v2H9v5h1v2h2M20 7h2v2h1v5h-1v2h-2"/>
+    <path fill="#8464c5" d="M7 28h3v-4h2v-6h2v-6h4v6h2v6h2v4h3v2H7Z"/>
+    <path fill="#ded1ff" d="M9 28h2v-5h2v-5h2v-6h2v6h2v5h2v5h2v1h-4v-4h-6v4H9Z"/>
+    <path fill="#5b428e" d="M15 20h2v3h-2z"/>
+    <path fill="#ffa672" d="M14 9h4v1h1v3h-1v1h-4v-1h-1v-3h1Z"/><path fill="#fff2b0" d="M14 10h3v2h-3Z"/>
+  </g>
+  <text x="134" y="48" font-size="25" font-weight="700" style="fill:#eaf2ff" >ESP32 Radio</text>
+  <text x="135" y="78" font-size="19" font-weight="500" style="fill:#c1cde3" >Multi-hop radio routing</text>
+  <text x="135" y="111" font-size="16" font-weight="600" style="fill:#cbb1ff" >ESP32 · RF95</text>
+  <path transform="translate(378 25)" d="M0 12L12 0M1 0H12V11" stroke="#cbb1ff" fill="none" stroke-width="2.5"/>
+  </g>
+</svg>

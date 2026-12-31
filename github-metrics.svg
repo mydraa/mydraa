@@ -1,81 +1,139 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="528" viewBox="0 0 840 528" role="img" aria-label="mydraa GitHub Metrics: 524 contributions in the last year">
-  <title>mydraa GitHub Metrics — 524 contributions in the last year</title>
-  <defs>
-    <linearGradient id="top-accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#238636"/>
-      <stop offset="55%" stop-color="#39d353"/>
-      <stop offset="100%" stop-color="#58a6ff"/>
-    </linearGradient>
-    <clipPath id="card-clip">
-      <rect x="1" y="1" width="838" height="526" rx="12"/>
-    </clipPath>
-  </defs>
-  <style>
-    text {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
-      font-variant-numeric: tabular-nums;
-    }
-  </style>
-
-  <!-- Main Card -->
-  <rect x="1" y="1" width="838" height="526" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
-  <rect x="1" y="1" width="838" height="3" fill="url(#top-accent)" clip-path="url(#card-clip)"/>
-
-  <!-- Header -->
-  <g id="header">
-    <clipPath id="avatar-clip"><circle cx="46" cy="48" r="19"/></clipPath><circle cx="46" cy="48" r="20.5" fill="none" stroke="#30363d" stroke-width="1.5"/><image href="data:image/jpeg;base64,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" x="27" y="29" width="38" height="38" clip-path="url(#avatar-clip)" preserveAspectRatio="xMidYMid slice"/>
-    <text x="78" y="45" font-size="19" font-weight="700" fill="#e6edf3">mydraa</text>
-    <rect x="157.0" y="29" width="96" height="20" rx="10" fill="#21262d" stroke="#21262d" stroke-width="1"/>
-    <text x="205.0" y="42.5" text-anchor="middle" font-size="10.5" font-weight="600" fill="#c9d1d9">GitHub Metrics</text>
-    <text x="78" y="64" font-size="11.5" fill="#8b949e">Rolling 12-month contribution analytics · Includes private contributions</text>
-
-    <!-- Exact GitHub Profile Contribution Total -->
-    <rect x="612" y="24" width="204" height="48" rx="10" fill="#0e2918" stroke="#1f6f3d" stroke-width="1"/>
-    <circle cx="629" cy="48" r="4.5" fill="#39d353"/>
-    <text x="642" y="56" font-size="24" font-weight="800" fill="#39d353">524</text>
-    <text x="698" y="44" font-size="11.5" font-weight="600" fill="#e6edf3">contributions</text>
-    <text x="698" y="58" font-size="10.5" fill="#8b949e">in the last year</text>
-  </g>
-
-  <line x1="24" y1="84" x2="816" y2="84" stroke="#21262d" stroke-width="1"/>
-
-  <!-- KPI Row -->
-  <g id="kpi-row">
-    <g transform="translate(24,96)"><rect width="189" height="66" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1"/><g transform="translate(14,12) scale(0.72)"><path fill="#8b949e" fill-rule="evenodd" d="M1.5 1.75a.75.75 0 00-1.5 0v12.5c0 .414.336.75.75.75h14.5a.75.75 0 000-1.5H1.5V1.75zm14.28 2.53a.75.75 0 00-1.06-1.06L10 7.94 7.53 5.47a.75.75 0 00-1.06 0L3.22 8.72a.75.75 0 001.06 1.06L7 7.06l2.47 2.47a.75.75 0 001.06 0l5.25-5.25z"/></g><text x="30" y="21" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#8b949e">LAST 30 DAYS</text><text x="14" y="43" font-size="19" font-weight="700" fill="#e6edf3">198</text><text x="14" y="57" font-size="10" fill="#8b949e">23 active days · 6.6/day</text></g><g transform="translate(225,96)"><rect width="189" height="66" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1"/><g transform="translate(14,12) scale(0.72)"><path fill="#8b949e" fill-rule="evenodd" d="M7.998 14.5c2.832 0 5-1.98 5-4.5 0-1.463-.68-2.19-1.879-3.383l-.036-.037c-1.013-1.008-2.3-2.29-2.834-4.434-.322.256-.63.579-.864.953-.432.696-.621 1.58-.046 2.73.473.947.67 2.284-.278 3.232-.61.61-1.545.84-2.403.633a2.788 2.788 0 01-1.436-.874A3.21 3.21 0 003 10c0 2.53 2.164 4.5 4.998 4.5zM9.533.753C9.496.34 9.16.009 8.77.146 7.035.75 4.34 3.187 5.997 6.5c.344.689.285 1.218.003 1.5-.419.419-1.54.487-2.04-.856-.152-.41-.669-.562-.988-.266C2.03 7.756 1.5 8.859 1.5 10c0 3.314 2.91 6 6.5 6s6.5-2.686 6.5-6c0-2.165-.977-3.215-2.327-4.557-1.158-1.15-2.502-2.487-2.64-4.69z"/></g><text x="30" y="21" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#8b949e">BEST STREAK</text><text x="14" y="43" font-size="19" font-weight="700" fill="#e6edf3">17 days</text><text x="14" y="57" font-size="10" fill="#8b949e">Current: 0 days</text></g><g transform="translate(426,96)"><rect width="189" height="66" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1"/><g transform="translate(14,12) scale(0.72)"><path fill="#8b949e" fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></g><text x="30" y="21" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#8b949e">PEAK DAY</text><text x="14" y="43" font-size="19" font-weight="700" fill="#e6edf3">41</text><text x="14" y="57" font-size="10" fill="#8b949e">14 Dec 2026 · 76 active</text></g><g transform="translate(627,96)"><rect width="189" height="66" rx="8" fill="#161b22" stroke="#21262d" stroke-width="1"/><g transform="translate(14,12) scale(0.72)"><path fill="#8b949e" fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/></g><text x="30" y="21" font-size="9.5" font-weight="600" letter-spacing="0.6" fill="#8b949e">REPOSITORIES</text><text x="14" y="43" font-size="19" font-weight="700" fill="#e6edf3">19</text><text x="14" y="57" font-size="10" fill="#8b949e">31 contributed · 27 PRs</text></g>
-  </g>
-
-  <!-- Daily Contributions Chart (Last 30 Days) -->
-  <g id="daily-chart">
-    <rect x="24" y="176" width="792" height="172" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1"/>
-    <text x="40" y="199" font-size="13" font-weight="700" fill="#e6edf3">Daily Contributions</text>
-    <text x="172" y="199" font-size="11" fill="#8b949e">·  Last 30 days</text>
-    <text x="692" y="199" text-anchor="end" font-size="9.5" fill="#8b949e">Less</text><rect x="698" y="190" width="10" height="10" rx="2.2" fill="#21262d" stroke="#30363d" stroke-width="0.7"/><rect x="712" y="190" width="10" height="10" rx="2.2" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.7"/><rect x="726" y="190" width="10" height="10" rx="2.2" fill="#006d32" stroke="#238636" stroke-width="0.7"/><rect x="740" y="190" width="10" height="10" rx="2.2" fill="#26a641" stroke="#2ea043" stroke-width="0.7"/><rect x="754" y="190" width="10" height="10" rx="2.2" fill="#39d353" stroke="#56d364" stroke-width="0.7"/><text x="770" y="199" text-anchor="start" font-size="9.5" fill="#8b949e">More</text>
-    <rect x="36" y="210" width="768" height="129" rx="7" fill="#0d1117" stroke="#21262d" stroke-width="0.8"/>
-    <line x1="64.0" y1="319.0" x2="800.0" y2="319.0" stroke="#30363d" stroke-width="1"/><text x="56.0" y="322.5" text-anchor="end" font-size="9.5" fill="#8b949e">0</text><line x1="64.0" y1="288.7" x2="800.0" y2="288.7" stroke="#21262d" stroke-width="1" stroke-dasharray="3,3"/><text x="56.0" y="292.2" text-anchor="end" font-size="9.5" fill="#8b949e">15</text><line x1="64.0" y1="258.3" x2="800.0" y2="258.3" stroke="#21262d" stroke-width="1" stroke-dasharray="3,3"/><text x="56.0" y="261.8" text-anchor="end" font-size="9.5" fill="#8b949e">30</text><line x1="64.0" y1="228.0" x2="800.0" y2="228.0" stroke="#21262d" stroke-width="1" stroke-dasharray="3,3"/><text x="56.0" y="231.5" text-anchor="end" font-size="9.5" fill="#8b949e">45</text>
-    <g><title>2026-12-02: 10 contributions</title><rect x="68.3" y="294.9" width="16.0" height="24.1" rx="3.5" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="76.3" y="290.4" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">10</text></g><g><title>2026-12-03: 9 contributions</title><rect x="92.8" y="296.8" width="16.0" height="22.2" rx="3.5" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="100.8" y="292.3" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">9</text></g><g><title>2026-12-04: 2 contributions</title><rect x="117.3" y="310.2" width="16.0" height="8.8" rx="2.2" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="125.3" y="305.7" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">2</text></g><g><title>2026-12-05: 6 contributions</title><rect x="141.9" y="302.5" width="16.0" height="16.5" rx="3.5" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="149.9" y="298.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">6</text></g><g><title>2026-12-06: 1 contribution</title><rect x="166.4" y="312.1" width="16.0" height="6.9" rx="2.2" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="174.4" y="307.6" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">1</text></g><g><title>2026-12-07: 1 contribution</title><rect x="190.9" y="312.1" width="16.0" height="6.9" rx="2.2" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="198.9" y="307.6" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">1</text></g><g><title>2026-12-08: 9 contributions</title><rect x="215.5" y="296.8" width="16.0" height="22.2" rx="3.5" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="223.5" y="292.3" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">9</text></g><g><title>2026-12-09: 24 contributions</title><rect x="240.0" y="268.1" width="16.0" height="50.9" rx="3.5" fill="#26a641" stroke="#2ea043" stroke-width="0.9"/><text x="248.0" y="263.6" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">24</text></g><g><title>2026-12-10: 10 contributions</title><rect x="264.5" y="294.9" width="16.0" height="24.1" rx="3.5" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="272.5" y="290.4" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">10</text></g><g><title>2026-12-11: 7 contributions</title><rect x="289.1" y="300.6" width="16.0" height="18.4" rx="3.5" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="297.1" y="296.1" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">7</text></g><g><title>2026-12-12: 13 contributions</title><rect x="313.6" y="289.2" width="16.0" height="29.8" rx="3.5" fill="#006d32" stroke="#238636" stroke-width="0.9"/><text x="321.6" y="284.7" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">13</text></g><g><title>2026-12-13: 8 contributions</title><rect x="338.1" y="298.7" width="16.0" height="20.3" rx="3.5" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="346.1" y="294.2" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">8</text></g><g><title>2026-12-14: 41 contributions</title><rect x="362.7" y="235.6" width="16.0" height="83.4" rx="3.5" fill="#39d353" stroke="#56d364" stroke-width="0.9"/><text x="370.7" y="231.1" text-anchor="middle" font-size="9.5" font-weight="700" fill="#39d353">41</text></g><g><title>2026-12-15: 5 contributions</title><rect x="387.2" y="304.4" width="16.0" height="14.6" rx="3.5" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="395.2" y="299.9" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">5</text></g><rect x="411.7" y="316.0" width="16.0" height="3" rx="1.5" fill="#21262d"><title>2026-12-16: 0 contributions</title></rect><g><title>2026-12-17: 7 contributions</title><rect x="436.3" y="300.6" width="16.0" height="18.4" rx="3.5" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="444.3" y="296.1" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">7</text></g><g><title>2026-12-18: 8 contributions</title><rect x="460.8" y="298.7" width="16.0" height="20.3" rx="3.5" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="468.8" y="294.2" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">8</text></g><rect x="485.3" y="316.0" width="16.0" height="3" rx="1.5" fill="#21262d"><title>2026-12-19: 0 contributions</title></rect><rect x="509.9" y="316.0" width="16.0" height="3" rx="1.5" fill="#21262d"><title>2026-12-20: 0 contributions</title></rect><g><title>2026-12-21: 4 contributions</title><rect x="534.4" y="306.4" width="16.0" height="12.6" rx="3.5" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="542.4" y="301.9" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">4</text></g><g><title>2026-12-22: 9 contributions</title><rect x="558.9" y="296.8" width="16.0" height="22.2" rx="3.5" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="566.9" y="292.3" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">9</text></g><rect x="583.5" y="316.0" width="16.0" height="3" rx="1.5" fill="#21262d"><title>2026-12-23: 0 contributions</title></rect><g><title>2026-12-24: 12 contributions</title><rect x="608.0" y="291.1" width="16.0" height="27.9" rx="3.5" fill="#006d32" stroke="#238636" stroke-width="0.9"/><text x="616.0" y="286.6" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">12</text></g><g><title>2026-12-25: 1 contribution</title><rect x="632.5" y="312.1" width="16.0" height="6.9" rx="2.2" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="640.5" y="307.6" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">1</text></g><g><title>2026-12-26: 4 contributions</title><rect x="657.1" y="306.4" width="16.0" height="12.6" rx="3.5" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="665.1" y="301.9" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">4</text></g><g><title>2026-12-27: 6 contributions</title><rect x="681.6" y="302.5" width="16.0" height="16.5" rx="3.5" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="689.6" y="298.0" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">6</text></g><g><title>2026-12-28: 1 contribution</title><rect x="706.1" y="312.1" width="16.0" height="6.9" rx="2.2" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.9"/><text x="714.1" y="307.6" text-anchor="middle" font-size="9.5" font-weight="600" fill="#c9d1d9">1</text></g><rect x="730.7" y="316.0" width="16.0" height="3" rx="1.5" fill="#21262d"><title>2026-12-29: 0 contributions</title></rect><rect x="755.2" y="316.0" width="16.0" height="3" rx="1.5" fill="#21262d"><title>2026-12-30: 0 contributions</title></rect><rect x="779.7" y="316.0" width="16.0" height="3" rx="1.5" fill="#21262d"><title>2026-12-31: 0 contributions</title></rect>
-    <text x="68.3" y="336" text-anchor="start" font-size="9.5" font-weight="400" fill="#8b949e">02 Dec</text><text x="198.9" y="336" text-anchor="middle" font-size="9.5" font-weight="400" fill="#8b949e">07 Dec</text><text x="321.6" y="336" text-anchor="middle" font-size="9.5" font-weight="400" fill="#8b949e">12 Dec</text><text x="444.3" y="336" text-anchor="middle" font-size="9.5" font-weight="400" fill="#8b949e">17 Dec</text><text x="566.9" y="336" text-anchor="middle" font-size="9.5" font-weight="400" fill="#8b949e">22 Dec</text><text x="689.6" y="336" text-anchor="middle" font-size="9.5" font-weight="400" fill="#8b949e">27 Dec</text><text x="795.7" y="336" text-anchor="end" font-size="9.5" font-weight="600" fill="#e6edf3">31 Dec</text>
-  </g>
-
-  <!-- Bottom Row: Monthly Activity + Top Languages -->
-  <g id="bottom-row">
-    <!-- Left: Monthly Contributions -->
-    <rect x="24" y="362" width="488" height="134" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1"/>
-    <text x="40" y="384" font-size="13" font-weight="700" fill="#e6edf3">Monthly Activity</text>
-    <text x="155" y="384" font-size="11" fill="#8b949e">·  Rolling 12 months</text>
-    <text x="496" y="384" text-anchor="end" font-size="11" font-weight="600" fill="#39d353">Total: 524</text>
-    <rect x="34" y="394" width="468" height="96" rx="7" fill="#0d1117" stroke="#21262d" stroke-width="0.8"/>
-    <line x1="40.0" y1="472.0" x2="496.0" y2="472.0" stroke="#30363d" stroke-width="1"/><rect x="46.5" y="469.0" width="22.0" height="3" rx="1.5" fill="#21262d"><title>Dec 2025: 0 contributions</title></rect><text x="57.5" y="486" text-anchor="middle" font-size="9" font-weight="400" fill="#8b949e">Dec</text><rect x="81.6" y="469.0" width="22.0" height="3" rx="1.5" fill="#21262d"><title>Jan 2026: 0 contributions</title></rect><text x="92.6" y="486" text-anchor="middle" font-size="9" font-weight="400" fill="#8b949e">Jan</text><rect x="116.7" y="469.0" width="22.0" height="3" rx="1.5" fill="#21262d"><title>Feb 2026: 0 contributions</title></rect><text x="127.7" y="486" text-anchor="middle" font-size="9" font-weight="400" fill="#8b949e">Feb</text><rect x="151.8" y="469.0" width="22.0" height="3" rx="1.5" fill="#21262d"><title>Mar 2026: 0 contributions</title></rect><text x="162.8" y="486" text-anchor="middle" font-size="9" font-weight="400" fill="#8b949e">Mar</text><rect x="186.8" y="469.0" width="22.0" height="3" rx="1.5" fill="#21262d"><title>Apr 2026: 0 contributions</title></rect><text x="197.8" y="486" text-anchor="middle" font-size="9" font-weight="400" fill="#8b949e">Apr</text><g><title>May 2026: 9 contributions</title><rect x="221.9" y="465.2" width="22.0" height="6.8" rx="2.0" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.8"/><text x="232.9" y="460.7" text-anchor="middle" font-size="9" font-weight="600" fill="#c9d1d9">9</text></g><text x="232.9" y="486" text-anchor="middle" font-size="9" font-weight="400" fill="#8b949e">May</text><g><title>Jun 2026: 3 contributions</title><rect x="257.0" y="466.7" width="22.0" height="5.3" rx="2.0" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.8"/><text x="268.0" y="462.2" text-anchor="middle" font-size="9" font-weight="600" fill="#c9d1d9">3</text></g><text x="268.0" y="486" text-anchor="middle" font-size="9" font-weight="400" fill="#8b949e">Jun</text><rect x="292.1" y="469.0" width="22.0" height="3" rx="1.5" fill="#21262d"><title>Jul 2026: 0 contributions</title></rect><text x="303.1" y="486" text-anchor="middle" font-size="9" font-weight="400" fill="#8b949e">Jul</text><g><title>Aug 2026: 49 contributions</title><rect x="327.2" y="454.7" width="22.0" height="17.3" rx="3.5" fill="#006d32" stroke="#238636" stroke-width="0.8"/><text x="338.2" y="450.2" text-anchor="middle" font-size="9" font-weight="600" fill="#c9d1d9">49</text></g><text x="338.2" y="486" text-anchor="middle" font-size="9" font-weight="400" fill="#8b949e">Aug</text><g><title>Sep 2026: 129 contributions</title><rect x="362.2" y="433.8" width="22.0" height="38.2" rx="3.5" fill="#26a641" stroke="#2ea043" stroke-width="0.8"/><text x="373.2" y="429.3" text-anchor="middle" font-size="9" font-weight="600" fill="#c9d1d9">129</text></g><text x="373.2" y="486" text-anchor="middle" font-size="9" font-weight="400" fill="#8b949e">Sep</text><g><title>Oct 2026: 4 contributions</title><rect x="397.3" y="466.5" width="22.0" height="5.5" rx="2.0" fill="#0e4429" stroke="#1f6f3d" stroke-width="0.8"/><text x="408.3" y="462.0" text-anchor="middle" font-size="9" font-weight="600" fill="#c9d1d9">4</text></g><text x="408.3" y="486" text-anchor="middle" font-size="9" font-weight="400" fill="#8b949e">Oct</text><g><title>Nov 2026: 125 contributions</title><rect x="432.4" y="434.9" width="22.0" height="37.1" rx="3.5" fill="#26a641" stroke="#2ea043" stroke-width="0.8"/><text x="443.4" y="430.4" text-anchor="middle" font-size="9" font-weight="600" fill="#c9d1d9">125</text></g><text x="443.4" y="486" text-anchor="middle" font-size="9" font-weight="400" fill="#8b949e">Nov</text><g><title>Dec 2026: 205 contributions</title><rect x="467.5" y="414.0" width="22.0" height="58.0" rx="3.5" fill="#39d353" stroke="#56d364" stroke-width="0.8"/><text x="478.5" y="409.5" text-anchor="middle" font-size="9" font-weight="700" fill="#39d353">205</text></g><text x="478.5" y="486" text-anchor="middle" font-size="9" font-weight="600" fill="#e6edf3">Dec</text>
-
-    <!-- Right: Top Languages -->
-    <rect x="524" y="362" width="292" height="134" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1"/>
-    <text x="540" y="384" font-size="13" font-weight="700" fill="#e6edf3">Top Languages</text>
-    <text x="800" y="384" text-anchor="end" font-size="10.5" fill="#8b949e">15 languages</text>
-    <clipPath id="lang-bar-clip"><rect x="540.0" y="398.0" width="260.0" height="9.0" rx="4.5"/></clipPath><rect x="540.0" y="398.0" width="260.0" height="9.0" rx="4.5" fill="#21262d"/><g clip-path="url(#lang-bar-clip)"><rect x="540.00" y="398.0" width="89.16" height="9.0" fill="#3178c6"><title>TypeScript: 35.3%</title></rect><rect x="630.66" y="398.0" width="67.09" height="9.0" fill="#f1e05a"><title>JavaScript: 26.6%</title></rect><rect x="699.25" y="398.0" width="46.57" height="9.0" fill="#3572A5"><title>Python: 18.4%</title></rect><rect x="747.32" y="398.0" width="15.76" height="9.0" fill="#A97BFF"><title>Kotlin: 6.2%</title></rect><rect x="764.58" y="398.0" width="14.22" height="9.0" fill="#dea584"><title>Rust: 5.6%</title></rect><rect x="780.30" y="398.0" width="19.70" height="9.0" fill="#8b949e"><title>Other: 7.8%</title></rect></g><g transform="translate(540,428)"><circle cx="4" cy="-3.5" r="4" fill="#3178c6"/><text x="14" y="0" font-size="11" font-weight="500" fill="#e6edf3">TypeScript</text><text x="120" y="0" text-anchor="end" font-size="10.5" fill="#8b949e">35.3%</text></g><g transform="translate(678,428)"><circle cx="4" cy="-3.5" r="4" fill="#f1e05a"/><text x="14" y="0" font-size="11" font-weight="500" fill="#e6edf3">JavaScript</text><text x="122" y="0" text-anchor="end" font-size="10.5" fill="#8b949e">26.6%</text></g><g transform="translate(540,452)"><circle cx="4" cy="-3.5" r="4" fill="#3572A5"/><text x="14" y="0" font-size="11" font-weight="500" fill="#e6edf3">Python</text><text x="120" y="0" text-anchor="end" font-size="10.5" fill="#8b949e">18.4%</text></g><g transform="translate(678,452)"><circle cx="4" cy="-3.5" r="4" fill="#A97BFF"/><text x="14" y="0" font-size="11" font-weight="500" fill="#e6edf3">Kotlin</text><text x="122" y="0" text-anchor="end" font-size="10.5" fill="#8b949e">6.2%</text></g><g transform="translate(540,476)"><circle cx="4" cy="-3.5" r="4" fill="#dea584"/><text x="14" y="0" font-size="11" font-weight="500" fill="#e6edf3">Rust</text><text x="120" y="0" text-anchor="end" font-size="10.5" fill="#8b949e">5.6%</text></g><g transform="translate(678,476)"><circle cx="4" cy="-3.5" r="4" fill="#8b949e"/><text x="14" y="0" font-size="11" font-weight="500" fill="#e6edf3">Other</text><text x="122" y="0" text-anchor="end" font-size="10.5" fill="#8b949e">7.8%</text></g>
-  </g>
-
-  <!-- Footer -->
-  <g id="footer">
-    <text x="26" y="515" font-size="10" fill="#8b949e">Source: GitHub GraphQL contributionCalendar · Private contributions included</text>
-    <text x="814" y="515" text-anchor="end" font-size="10" fill="#8b949e">Synced 31 Dec 2026 · Europe/Paris</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="370" viewBox="0 0 840 370" role="img">
+<title>524 contributions over the last year, 198 in the last 30 days</title>
+<style>text {font-family: ui-monospace, Consolas, "Liberation Mono", monospace}</style>
+<rect x="1" y="1" width="838" height="368" rx="12" fill="#121a2b" stroke="#2b3850" stroke-width="1.5"/>
+<text x="26" y="42" font-size="24" font-weight="bold" fill="#72f8be">&gt; ACTIVITY</text>
+<text x="811" y="41" font-size="16" text-anchor="end" fill="#bfcee3">Last 12 months · incl. private · 31 Dec 2026</text>
+<g fill="#eaf2ff" text-anchor="middle" shape-rendering="crispEdges">
+<path transform="translate(62.5 75) scale(5)" d="M0 0h1v1h-1ZM1 0h1v1h-1ZM2 0h1v1h-1ZM3 0h1v1h-1ZM4 0h1v1h-1ZM0 1h1v1h-1ZM0 2h1v1h-1ZM0 3h1v1h-1ZM1 3h1v1h-1ZM2 3h1v1h-1ZM3 3h1v1h-1ZM4 4h1v1h-1ZM4 5h1v1h-1ZM0 6h1v1h-1ZM1 6h1v1h-1ZM2 6h1v1h-1ZM3 6h1v1h-1ZM7 0h1v1h-1ZM8 0h1v1h-1ZM9 0h1v1h-1ZM6 1h1v1h-1ZM10 1h1v1h-1ZM10 2h1v1h-1ZM9 3h1v1h-1ZM8 4h1v1h-1ZM7 5h1v1h-1ZM6 6h1v1h-1ZM7 6h1v1h-1ZM8 6h1v1h-1ZM9 6h1v1h-1ZM10 6h1v1h-1ZM15 0h1v1h-1ZM14 1h1v1h-1ZM15 1h1v1h-1ZM13 2h1v1h-1ZM15 2h1v1h-1ZM12 3h1v1h-1ZM15 3h1v1h-1ZM12 4h1v1h-1ZM13 4h1v1h-1ZM14 4h1v1h-1ZM15 4h1v1h-1ZM16 4h1v1h-1ZM15 5h1v1h-1ZM15 6h1v1h-1Z"><title>524</title></path>
+<text x="105" y="139" fill="#bfcee3" font-size="17">CONTRIBUTIONS</text>
+<path transform="translate(287.5 75) scale(5)" d="M0 0h1v1h-1ZM1 0h1v1h-1ZM2 0h1v1h-1ZM3 0h1v1h-1ZM4 0h1v1h-1ZM4 1h1v1h-1ZM3 2h1v1h-1ZM2 3h1v1h-1ZM1 4h1v1h-1ZM1 5h1v1h-1ZM1 6h1v1h-1ZM7 0h1v1h-1ZM8 0h1v1h-1ZM9 0h1v1h-1ZM6 1h1v1h-1ZM6 2h1v1h-1ZM6 3h1v1h-1ZM7 3h1v1h-1ZM8 3h1v1h-1ZM9 3h1v1h-1ZM6 4h1v1h-1ZM10 4h1v1h-1ZM6 5h1v1h-1ZM10 5h1v1h-1ZM7 6h1v1h-1ZM8 6h1v1h-1ZM9 6h1v1h-1Z"><title>76</title></path>
+<text x="315" y="139" fill="#bfcee3" font-size="17">ACTIVE DAYS</text>
+<path transform="translate(497.5 75) scale(5)" d="M2 0h1v1h-1ZM1 1h1v1h-1ZM2 1h1v1h-1ZM2 2h1v1h-1ZM2 3h1v1h-1ZM2 4h1v1h-1ZM2 5h1v1h-1ZM1 6h1v1h-1ZM2 6h1v1h-1ZM3 6h1v1h-1ZM6 0h1v1h-1ZM7 0h1v1h-1ZM8 0h1v1h-1ZM9 0h1v1h-1ZM10 0h1v1h-1ZM10 1h1v1h-1ZM9 2h1v1h-1ZM8 3h1v1h-1ZM7 4h1v1h-1ZM7 5h1v1h-1ZM7 6h1v1h-1Z"><title>17</title></path>
+<text x="525" y="139" fill="#bfcee3" font-size="17">BEST STREAK (D)</text>
+<path transform="translate(707.5 75) scale(5)" d="M3 0h1v1h-1ZM2 1h1v1h-1ZM3 1h1v1h-1ZM1 2h1v1h-1ZM3 2h1v1h-1ZM0 3h1v1h-1ZM3 3h1v1h-1ZM0 4h1v1h-1ZM1 4h1v1h-1ZM2 4h1v1h-1ZM3 4h1v1h-1ZM4 4h1v1h-1ZM3 5h1v1h-1ZM3 6h1v1h-1ZM8 0h1v1h-1ZM7 1h1v1h-1ZM8 1h1v1h-1ZM8 2h1v1h-1ZM8 3h1v1h-1ZM8 4h1v1h-1ZM8 5h1v1h-1ZM7 6h1v1h-1ZM8 6h1v1h-1ZM9 6h1v1h-1Z"><title>41</title></path>
+<text x="735" y="139" fill="#bfcee3" font-size="17">PEAK DAY</text>
+</g>
+<path d="M25 164H815 M536 188V346 M210 78V133 M420 78V133 M630 78V133" stroke="#2b3850" stroke-width="2"/>
+<text x="28" y="201" font-size="18" font-weight="bold" fill="#eaf2ff">Last 30 days</text>
+<text x="506" y="201" text-anchor="end" font-size="17" fill="#72f8be">198 contributions</text>
+<text x="565" y="201" font-size="18" font-weight="bold" fill="#eaf2ff">Top languages</text>
+<pattern id="grid" patternUnits="userSpaceOnUse" x="28" y="219" width="16" height="14"><rect width="13" height="11" fill="#2b3850"/></pattern>
+<rect x="28" y="219" width="480" height="98" fill="url(#grid)"/>
+<g><title>2026-12-02 · 10</title>
+<rect x="28" y="303" width="13" height="11" fill="#42cf97"/>
+<rect x="28" y="289" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-03 · 9</title>
+<rect x="44" y="303" width="13" height="11" fill="#42cf97"/>
+<rect x="44" y="289" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-04 · 2</title>
+<rect x="60" y="303" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-05 · 6</title>
+<rect x="76" y="303" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-06 · 1</title>
+<rect x="92" y="303" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-07 · 1</title>
+<rect x="108" y="303" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-08 · 9</title>
+<rect x="124" y="303" width="13" height="11" fill="#42cf97"/>
+<rect x="124" y="289" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-09 · 24</title>
+<rect x="140" y="303" width="13" height="11" fill="#42cf97"/>
+<rect x="140" y="289" width="13" height="11" fill="#42cf97"/>
+<rect x="140" y="275" width="13" height="11" fill="#42cf97"/>
+<rect x="140" y="261" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-10 · 10</title>
+<rect x="156" y="303" width="13" height="11" fill="#42cf97"/>
+<rect x="156" y="289" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-11 · 7</title>
+<rect x="172" y="303" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-12 · 13</title>
+<rect x="188" y="303" width="13" height="11" fill="#42cf97"/>
+<rect x="188" y="289" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-13 · 8</title>
+<rect x="204" y="303" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-14 · 41</title>
+<rect x="220" y="303" width="13" height="11" fill="#42cf97"/>
+<rect x="220" y="289" width="13" height="11" fill="#42cf97"/>
+<rect x="220" y="275" width="13" height="11" fill="#42cf97"/>
+<rect x="220" y="261" width="13" height="11" fill="#42cf97"/>
+<rect x="220" y="247" width="13" height="11" fill="#42cf97"/>
+<rect x="220" y="233" width="13" height="11" fill="#42cf97"/>
+<rect x="220" y="219" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-15 · 5</title>
+<rect x="236" y="303" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-16 · 0</title>
+</g>
+<g><title>2026-12-17 · 7</title>
+<rect x="268" y="303" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-18 · 8</title>
+<rect x="284" y="303" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-19 · 0</title>
+</g>
+<g><title>2026-12-20 · 0</title>
+</g>
+<g><title>2026-12-21 · 4</title>
+<rect x="332" y="303" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-22 · 9</title>
+<rect x="348" y="303" width="13" height="11" fill="#42cf97"/>
+<rect x="348" y="289" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-23 · 0</title>
+</g>
+<g><title>2026-12-24 · 12</title>
+<rect x="380" y="303" width="13" height="11" fill="#42cf97"/>
+<rect x="380" y="289" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-25 · 1</title>
+<rect x="396" y="303" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-26 · 4</title>
+<rect x="412" y="303" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-27 · 6</title>
+<rect x="428" y="303" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-28 · 1</title>
+<rect x="444" y="303" width="13" height="11" fill="#72f8be"/>
+</g>
+<g><title>2026-12-29 · 0</title>
+</g>
+<g><title>2026-12-30 · 0</title>
+</g>
+<g><title>2026-12-31 · 0</title>
+</g>
+<text x="28" y="343" font-size="15" fill="#bfcee3">2026-12-02</text>
+<text x="506" y="343" text-anchor="end" font-size="15" fill="#bfcee3">2026-12-31</text>
+<rect x="566" y="219" width="12" height="12" fill="#3178c6"/>
+<text x="590" y="231" font-size="17" fill="#eaf2ff">TypeScript</text>
+<text x="811" y="231" text-anchor="end" font-size="17" fill="#bfcee3">35.3%</text>
+<rect x="566" y="247" width="12" height="12" fill="#f1e05a"/>
+<text x="590" y="259" font-size="17" fill="#eaf2ff">JavaScript</text>
+<text x="811" y="259" text-anchor="end" font-size="17" fill="#bfcee3">26.6%</text>
+<rect x="566" y="275" width="12" height="12" fill="#3572A5"/>
+<text x="590" y="287" font-size="17" fill="#eaf2ff">Python</text>
+<text x="811" y="287" text-anchor="end" font-size="17" fill="#bfcee3">18.4%</text>
+<rect x="566" y="303" width="12" height="12" fill="#A97BFF"/>
+<text x="590" y="315" font-size="17" fill="#eaf2ff">Kotlin</text>
+<text x="811" y="315" text-anchor="end" font-size="17" fill="#bfcee3">6.2%</text>
+<rect x="566" y="331" width="12" height="12" fill="#dea584"/>
+<text x="590" y="343" font-size="17" fill="#eaf2ff">Rust</text>
+<text x="811" y="343" text-anchor="end" font-size="17" fill="#bfcee3">5.6%</text>
 </svg>

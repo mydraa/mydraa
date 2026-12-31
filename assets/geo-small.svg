@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="157" viewBox="0 0 190 157" role="img">
+  <title>GeoMaster · Visual geography atlas</title>
+  <style>text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#edf3ff} .mono {font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}</style>
+  <g transform="translate(5 0)">
+  <rect x="0.75" y="0.75" width="183.5" height="146.5" fill="#121a2b" rx="12" stroke="#2b3850" stroke-width="1.5"/>
+  <rect x="62.75" y="12.75" width="58.5" height="58.5" fill="#3c3042" rx="8" stroke="#3c3042" stroke-width="1.5"/>
+  <g transform="translate(63 13) scale(1.8125)" shape-rendering="crispEdges">
+    <path fill="#477ed5" d="M12 3h8v1h3v2h3v2h2v4h1v9h-2v3h-2v2h-3v2h-3v1h-7v-1H9v-2H6v-3H4v-3H3v-8h1V9h2V6h3V4h3Z"/>
+    <path fill="#6abeff" d="M12 4h8v1h3v2h2v2h2v5H5v-3h1V9h2V7h2V5h2Z"/>
+    <path fill="#ffe392" d="M12 4h6v2h-3v3h-3v4H9v4H6v-2H4v-3h1V9h2V7h3V5h2Zm7 3h4v2h3v3h2v5h-4v-2h-4v-2h-3v-3h2ZM11 16h4v2h4v2h-2v3h-2v3h-2v-5h-2Z"/>
+    <path fill="#fa9670" d="M6 15h3v2H6Zm5 4h2v2h-2Zm2 5h2v2h-2ZM20 13h4v2h-4Zm4 2h4v2h-4Z"/>
+    <path d="M4 25h5v-1h4v-2h5v-2h4v-2h4v-2h3v-2h2" stroke="#ffe0bf" fill="none"/>
+  </g>
+  <text x="92" y="99" font-size="19" font-weight="700" style="fill:#eaf2ff" text-anchor="middle">GeoMaster</text>
+  <text x="92" y="124" font-size="14" font-weight="500" style="fill:#c1cde3" text-anchor="middle">Visual geography atlas</text>
+  <path transform="translate(158 16)" d="M0 12L12 0M1 0H12V11" stroke="#ffbf83" fill="none" stroke-width="2.5"/>
+  </g>
+</svg>

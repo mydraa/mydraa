@@ -929,6 +929,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--input-json", help="Optional path to cached GraphQL user JSON (for offline testing).")
     parser.add_argument("--no-avatar-fetch", action="store_true", help="Skip fetching remote avatar image.")
     parser.add_argument("--now", help="Optional ISO-8601 timestamp override for deterministic tests.")
+    parser.add_argument("--detailed", action="store_true", help="Render the original full analytics report.")
     return parser.parse_args(argv)
 
 
@@ -947,10 +948,15 @@ def main(argv: list[str] | None = None) -> int:
 
     now = dt.datetime.fromisoformat(args.now) if args.now else None
     metrics = compute_metrics(user, args.timezone, now=now)
-    avatar_uri = None if args.no_avatar_fetch else fetch_avatar_data_uri(metrics.get("avatar_url"))
+    if args.detailed:
+        avatar_uri = None if args.no_avatar_fetch else fetch_avatar_data_uri(metrics.get("avatar_url"))
+        dark_svg = render_svg(metrics, DARK_THEME, avatar_uri)
+        light_svg = render_svg(metrics, LIGHT_THEME, avatar_uri)
+    else:
+        from profile_panel import render_panel
 
-    dark_svg = render_svg(metrics, DARK_THEME, avatar_uri)
-    light_svg = render_svg(metrics, LIGHT_THEME, avatar_uri)
+        dark_svg = render_panel(metrics, light=False)
+        light_svg = render_panel(metrics, light=True)
 
     Path(args.dark_out).write_text(dark_svg, encoding="utf-8")
     Path(args.light_out).write_text(light_svg, encoding="utf-8")
