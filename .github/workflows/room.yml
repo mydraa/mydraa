@@ -1,0 +1,39 @@
+name: Toulouse room
+on:
+  workflow_run:
+    workflows: [Metrics]
+    branches: [main]
+    types: [completed]
+  schedule:
+    # UTC. Extra light checks around sunrise and sunset, in addition to Metrics.
+    - cron: "23 5,8,16,20,21 * * *"
+  workflow_dispatch:
+
+# Serialize writes with the metrics job. No token is sent to the weather API.
+concurrency:
+  group: github-metrics
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  weather:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Check lighting and weather rules
+        run: node --test .github/scripts/room-weather.test.mjs
+      - name: Read current Toulouse conditions
+        run: node .github/scripts/room-weather.mjs
+      - name: Publish only visible changes
+        run: |
+          git diff --quiet -- assets/room.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/room.svg
+          git commit -m "Refresh the sky over Toulouse"
+          git push origin HEAD:main

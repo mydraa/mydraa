@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="./assets/room.svg" width="100%" alt="MYDRAA — my desk in pixel art. The terminal cycles through my projects and a YOLO demo spots the sleeping cat.">
+  <img src="./assets/room.svg" width="100%" alt="MYDRAA — my two-screen setup overlooking Toulouse. I take a coffee break as a BelugaXL flies by and YOLO spots the sleeping cat."><br>
+  <sub>Toulouse sky &amp; lighting adapted from <a href="https://open-meteo.com/">Open-Meteo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
 </p>
 
 <p align="center">
