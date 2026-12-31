@@ -2,10 +2,9 @@
   <img src="./assets/room.svg" width="100%" alt="MYDRAA — my desk in pixel art. The terminal cycles through my projects and a YOLO demo spots the sleeping cat.">
 </p>
 
-<a href="https://www.linkedin.com/in/lucas-marge-57b9053b7/"><picture>
-  <source media="(max-width: 700px)" srcset="./assets/about-small.svg">
-  <img src="./assets/about.svg" width="100%" alt="Hi, I’m Lucas. I study Networks and Telecommunications at IUT de Blagnac and I’m looking for a 2027 internship in AI infrastructure or software engineering. Connect on LinkedIn.">
-</picture></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/lucas-marge-57b9053b7/"><picture><source media="(max-width: 700px)" srcset="./assets/about-small.svg"><img src="./assets/about.svg" width="100%" alt="Hi, I’m Lucas. I study Networks and Telecommunications at IUT de Blagnac and I’m looking for a 2027 internship in AI infrastructure or software engineering. Connect on LinkedIn."></picture></a>
+</p>
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/projects-small.svg">
@@ -13,20 +12,8 @@
 </picture>
 
 <p align="center">
-  <a href="https://github.com/mydraa/SAE32-part2"><picture>
-    <source media="(max-width: 700px)" srcset="./assets/radio-small.svg">
-    <img width="49%" src="./assets/radio.svg" alt="ESP32 Radio — multi-hop routing with RF95 modules">
-  </picture></a><a href="https://github.com/mydraa/yolo"><picture>
-    <source media="(max-width: 700px)" srcset="./assets/yolo-small.svg">
-    <img width="49%" src="./assets/yolo.svg" alt="YOLO on Raspberry Pi — object detection with Python and Picamera2">
-  </picture></a><br>
-  <a href="https://github.com/mydraa/SAE23"><picture>
-    <source media="(max-width: 700px)" srcset="./assets/iot-small.svg">
-    <img width="49%" src="./assets/iot.svg" alt="IoT Dashboard — live sensor readings with MQTT and MySQL">
-  </picture></a><a href="https://github.com/mydraa/geo"><picture>
-    <source media="(max-width: 700px)" srcset="./assets/geo-small.svg">
-    <img width="49%" src="./assets/geo.svg" alt="GeoMaster — visual geography atlas for GeoGuessr">
-  </picture></a>
+  <a href="https://github.com/mydraa/SAE32-part2"><picture><source media="(max-width: 700px)" srcset="./assets/radio-small.svg"><img width="49%" src="./assets/radio.svg" alt="ESP32 Radio — multi-hop routing with RF95 modules"></picture></a><a href="https://github.com/mydraa/yolo"><picture><source media="(max-width: 700px)" srcset="./assets/yolo-small.svg"><img width="49%" src="./assets/yolo.svg" alt="YOLO on Raspberry Pi — object detection with Python and Picamera2"></picture></a><br>
+  <a href="https://github.com/mydraa/SAE23"><picture><source media="(max-width: 700px)" srcset="./assets/iot-small.svg"><img width="49%" src="./assets/iot.svg" alt="IoT Dashboard — live sensor readings with MQTT and MySQL"></picture></a><a href="https://github.com/mydraa/geo"><picture><source media="(max-width: 700px)" srcset="./assets/geo-small.svg"><img width="49%" src="./assets/geo.svg" alt="GeoMaster — visual geography atlas for GeoGuessr"></picture></a>
 </p>
 
 <picture>
